@@ -1,5 +1,7 @@
+<br>
+
 <p align="center">
-  <img width="" height="" src="https://i.imgur.com/YWQtQqI.png">
+  <img width="" height="" src="https://i.imgur.com/ccro7R9.png">
 </p>
 
 ## Bem-vindo(a) a wiki do Live System Rescue
